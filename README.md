@@ -1,6 +1,6 @@
 # EX - 4 Auditing Cloud Activity Using AWS CloudTrail
-## NAME: Ramya G
-## REG NO: 212224220078
+## NAME: Ghavaskar VR
+## REG NO: 212225040093
 ## Aim
 
 To enable and analyze AWS CloudTrail logs to audit user and resource activities in a cloud environment.
